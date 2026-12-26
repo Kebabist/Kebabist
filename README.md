@@ -20,7 +20,7 @@ Most of my work sits between research models and running hardware. On the modeli
 
 ## Software Engineering
 
-- `open-loan-calculator` *(planned public release)*: Zero-dependency TypeScript core using 36-decimal `BigInt` fixed-point arithmetic for Iranian banking loan calculations, Solar Hijri (Jalali) calendar rules, Persian and Arabic-Indic digit validation, dual ESM/CJS builds, parity and smoke tests, and an optional React UI with RTL/LTR support.
+- [open-loan-calculator](https://github.com/Kebabist/open-loan-calculator): Zero-dependency TypeScript core using 36-decimal `BigInt` fixed-point arithmetic for Iranian banking loan calculations, Solar Hijri (Jalali) calendar rules, Persian and Arabic-Indic digit validation, dual ESM/CJS builds, parity and smoke tests, and an optional React UI with RTL/LTR support.
 
 ## Technologies
 
