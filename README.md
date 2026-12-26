@@ -1,4 +1,4 @@
-# Mohamad Jafari
+# Mohamad Jafari Hombari
 
 I build machine learning systems in PyTorch and low-level software in C and C++. My work spans computer vision, empirical model evaluation, signal processing, and embedded firmware for resource-constrained hardware.
 
