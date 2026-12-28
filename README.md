@@ -10,7 +10,7 @@ My work sits between research modeling and practical implementation: testing met
 
 - **BSc Thesis: Automatic Segmentation of the Glottic Opening Using Deep Learning-Based Methods** *(In progress, Isfahan University of Technology)*
 
-  Designing and implementing **AnatGlottis-Net**, a single-frame multi-task architecture for glottic-opening and vocal-fold segmentation, anatomical landmark localization, and glottal-contact estimation in laryngeal endoscopy. Reproduced `GlottisNetV2` and `S3AR U-Net` on the official BAGLS split, developed video-disjoint BAGLS-VF splits, and investigated segmentation failures (false positives, missed and empty masks, and loss-gradient behavior) across controlled ablations. Completed an eight-epoch full-partition PyTorch training run with checkpoint recovery and a locked held-out evaluation pass on Linux.
+  Developing **AnatGlottis-Net**, a single-frame multi-task architecture for glottic-opening and vocal-fold segmentation, anatomical landmark localization, and glottal-contact estimation in laryngeal endoscopy. Reproduced and evaluated existing methods on the official BAGLS split, developed video-disjoint BAGLS-VF splits, and investigated segmentation failures (false positives, missed and empty masks, and loss-gradient behavior) across controlled ablations. The research aims to improve robustness across variations in illumination, image quality, anatomy, and endoscope characteristics.
 
 - [**CellDISECT Baseline Audit**](https://github.com/Kebabist/celldisect-baseline-audit)
 
