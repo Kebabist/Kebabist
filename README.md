@@ -14,7 +14,7 @@ My work sits between research modeling and practical implementation: testing met
 
 - [**CellDISECT Baseline Audit**](https://github.com/Kebabist/celldisect-baseline-audit)
 
-  Independent technical and benchmarking audit of the released CellDISECT (`celldisect==0.1.7`) workflow. Re-ran an adapted perturbation-prediction tutorial on Norman K562 CRISPRa data using GenePT embeddings, comparing predictions against four baselines (`B0`–`B3`; `B3` for gene pairs only). Also performed a separate single-contrast counterfactual execution check on Kang PBMC data using `B0`. Examined implementation behavior, perturbation-split overlap, evaluation, and reproducibility limitations. This is an audit, not a full reproduction or model validation.
+ Independent audit of celldisect==0.1.7 covering a single-seed Norman/GenePT perturbation run (B0–B3 baselines), an adapted Kang PBMC check (B0), preprint-to-code discrepancies, split overlap, and reproducibility limits. Not a preprint reproduction or theoretical validation/refutation.
 
 - [**UCF101 Video Action Recognition**](https://github.com/Kebabist/Binary-Action-Recognition-with-UCF101-Dataset)
 
