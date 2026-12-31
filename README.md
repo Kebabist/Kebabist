@@ -1,65 +1,36 @@
 # Mohamad Jafari Hombari
 
-I build machine learning systems in PyTorch and low-level software in C and C++, spanning computer vision, empirical evaluation, signal processing, and embedded firmware.
+I'm a machine learning engineer and computer vision researcher working across biomedical imaging, video analysis, and edge deployment. My current thesis focuses on multi-task medical segmentation; my other work includes failure-mode analysis, empirical evaluation, and open-source baseline auditing.
 
-## Focus
+## Selected Work
 
-My work sits between research modeling and practical implementation: testing methods against simple baselines, inspecting failure modes, and writing efficient software for resource-constrained hardware.
+- **AnatGlottis-Net** *(BSc thesis, in progress, IUT)*
 
-## Machine Learning and Computer Vision
+  Single-frame multi-task architecture for glottic-opening and vocal-fold segmentation, landmark localization, and contact estimation on BAGLS and video-disjoint BAGLS-VF splits, with controlled ablations.
 
-- **BSc Thesis: Automatic Segmentation of the Glottic Opening Using Deep Learning-Based Methods** *(In progress, Isfahan University of Technology)*
+- [**CellDISECT Baseline Audit**](https://github.com/Kebabist/celldisect-baseline-audit) *(audit)*
 
-  Developing **AnatGlottis-Net**, a single-frame multi-task architecture for glottic-opening and vocal-fold segmentation, anatomical landmark localization, and glottal-contact estimation in laryngeal endoscopy. Reproduced and evaluated existing methods on the official BAGLS split, developed video-disjoint BAGLS-VF splits, and investigated segmentation failures (false positives, missed and empty masks, and loss-gradient behavior) across controlled ablations. The research aims to improve robustness across variations in illumination, image quality, anatomy, and endoscope characteristics.
+  Independent audit of `celldisect==0.1.7` covering single-seed Norman/GenePT (`B0`–`B3`), an adapted Kang PBMC check (`B0`), split overlap, and code discrepancies; not a reproduction or validation.
 
-- [**CellDISECT Baseline Audit**](https://github.com/Kebabist/celldisect-baseline-audit)
+- [**UCF101 Video Action Recognition**](https://github.com/Kebabist/Binary-Action-Recognition-with-UCF101-Dataset) *(coursework, Fall 2025)*
 
-  Independent audit of celldisect==0.1.7 covering a single-seed Norman/GenePT perturbation run (B0–B3 baselines), an adapted Kang PBMC check (B0), preprint-to-code discrepancies, split overlap, and reproducibility limits. Not a preprint reproduction or theoretical validation/refutation.
+  Individual CI-LAB project implementing five-class video classification with PyTorch, OpenCV frame sampling, a 2D CNN, and temporal mean pooling.
 
-- [**UCF101 Video Action Recognition**](https://github.com/Kebabist/Binary-Action-Recognition-with-UCF101-Dataset)
+- [**Vocalis**](https://github.com/Kebabist/Vocalis) *(edge AI)*
 
-  Implemented a video-classification pipeline as an individual CI-LAB coursework project (Fall 2025, IUT), using a five-class UCF101 subset, PyTorch, OpenCV frame sampling, a 2D CNN, and temporal mean pooling.
+  Offline voice-command inference using INT8-quantized Edge Impulse models, ESP32 FreeRTOS/I2S firmware, a portable C++ inference library, and a Flask upload UI.
 
-## Edge AI, Signal Processing, and Embedded Systems
+- [**Open Loan Calculator**](https://github.com/Kebabist/open-loan-calculator) *(software engineering)*
 
-- [**Vocalis**](https://github.com/Kebabist/Vocalis)
+  Zero-dependency TypeScript core using 36-decimal `BigInt` arithmetic for Iranian banking rules, Jalali dates, dual ESM/CJS builds, and parity tests.
 
-  Offline voice-command recognition using INT8-quantized Edge Impulse models and the EON Compiler. Includes ESP32 firmware built with FreeRTOS and I2S, a portable C++ inference library, and a Flask audio-upload interface.
+## Technical Strengths
 
-- [**CortexTrace**](https://github.com/Kebabist/CortexTrace)
-
-  32-channel EEG file-playback viewer and signal-processing tool built with PySide6, pyqtgraph, NumPy, and SciPy. Features ring-buffered replay, Butterworth and notch filtering, spectrograms, and desktop/Raspberry Pi profiles.
-
-- [**Smart Attendance System**](https://github.com/Kebabist/Smart-Attendance-system)
-
-  ESP32-based attendance and occupancy system combining LoRa and Wi-Fi messaging, RFID scanning, ultrasonic people counting, OTA updates, and a Flask/SQLite dashboard.
-
-## Software Engineering
-
-- [**Open Loan Calculator**](https://github.com/Kebabist/open-loan-calculator)
-
-  Zero-dependency TypeScript core for Iranian banking loan calculations, using 36-decimal `BigInt` fixed-point arithmetic. Supports Solar Hijri (Jalali) calendar rules, Persian and Arabic-Indic digit validation, dual ESM/CJS builds, parity and smoke tests, and an optional React interface with RTL/LTR support.
-
-- [**Academiq**](https://github.com/Kebabist/academiq)
-
-  Local-first Python and SQLite workspace for tracking graduate and PhD outreach, scholarships, internships, and application deadlines, with CI checks and Tailwind CSS styling.
-
-## Technologies
-
-Technologies used across my projects and thesis work.
-
-- **Languages:** Python, C, C++, TypeScript, SQL, Bash
-- **Machine Learning:** PyTorch, scikit-learn, OpenCV, NumPy, pandas, Scanpy, AnnData, scvi-tools
-- **Signal Processing and Visualization:** SciPy, PySide6, pyqtgraph, Qt Widgets
-- **Embedded Systems:** ESP32, AVR (ATmega32), Arduino, FreeRTOS, Raspberry Pi, LoRa, Edge Impulse
-- **Backend and Tools:** Flask, SQLite, Microsoft SQL Server (T-SQL), Linux, Git, GitHub Actions, pytest, Proteus
-
-**Currently exploring:** hardware-aware model optimization, on-device computer vision, and autonomous robotics.
+- **ML / Computer Vision:** Python · PyTorch · OpenCV · NumPy · scikit-learn · Edge Impulse (`int8`)
+- **Scientific / Signal Processing:** SciPy · pandas · Scanpy · AnnData · scvi-tools · PySide6 · pyqtgraph
+- **Systems / Embedded:** C · C++ · ESP32 · FreeRTOS · I2S · Raspberry Pi · LoRa
+- **Software Engineering:** TypeScript · React · SQL · Flask · SQLite · Linux · Git · GitHub Actions · pytest
 
 ## Contact
 
-- **Email:** [kebabist@proton.me](mailto:kebabist@proton.me)
-- **LinkedIn:** [linkedin.com/in/kebabist](https://linkedin.com/in/kebabist)
-- **GitLab:** [gitlab.com/Kebabist](https://gitlab.com/Kebabist)
-
-Interested in graduate research opportunities and software or embedded engineering roles involving machine learning, computer vision, and embedded AI.
+[LinkedIn](https://linkedin.com/in/kebabist) · [GitLab](https://gitlab.com/Kebabist) · [kebabist@proton.me](mailto:kebabist@proton.me)
